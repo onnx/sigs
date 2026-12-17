@@ -166,16 +166,9 @@ SIG-optimizations:
         - daquexian
         - fumihwh
     approvers:
-        - chensuyue
         - freddychiu
-        - ftian1
-        - hshen14
         - justinchuby
-        - mengniwang95
-        - thuang6
-        - yiliu30
-        - yuwenzho 
-        - XuehaoSun
+        - take-cheeze
 
 SIG-chairs:
     - andife
